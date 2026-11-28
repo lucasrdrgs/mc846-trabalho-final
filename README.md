@@ -18,7 +18,7 @@ Dados de telemarketing para prever se um possível cliente vai assinar um depós
 5. Execute o único arquivo de código fonte do projeto: `uv run papermill TrabalhoFinal.ipynb /dev/null --log-output`
 
 >[!CAUTION]
->Algumas cells do notebook demoram um pouco mais que outras para executar! A 29 principalmente!
+>Algumas cells do notebook demoram um pouco mais que outras para executar! A que fitta os modelos é a maior ofensora.
 
 ### TL;DR
 
