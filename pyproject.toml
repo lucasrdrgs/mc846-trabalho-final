@@ -28,4 +28,5 @@ dev = [
     "jupyterlab>=4.1.0",
     "nbconvert>=7.16.0",
     "nbformat>=5.10.0",
+    "papermill>=2.7.0",
 ]
